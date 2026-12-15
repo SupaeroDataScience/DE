@@ -35,6 +35,7 @@ nav:
       - PostgreSQL: 0_3_postgres.md
       - ETL: 0_2_ETL.md
       - Project: 0_4_project.md
+    - Data Security: secu.md
     - Cloud Systems:
       - Introduction: 1_1_overview.md
       - Cloud Computing & Google Cloud Platform: 1_2_cloud.md
